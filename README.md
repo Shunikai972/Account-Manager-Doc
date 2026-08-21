@@ -4,7 +4,7 @@ Standalone interactive documentation portal for Astro Account Manager.
 
 - **Current release**: `5.1.0`
 - **URL / Hosting**: [GitHub Pages](https://shunikai972.github.io/Account-Manager-Doc/)
-- **Download**: [latest Windows executable](https://github.com/Shunikai972/Roblox-Account-Manager/releases/latest/download/AstroAccountManager.exe)
+- **Download**: [Windows 5.1.0 executable](https://github.com/Shunikai972/Roblox-Account-Manager/raw/refs/heads/main/dist/AstroAccountManager.exe)
 - **Tech Stack**: HTML5, Vanilla CSS3 (Glassmorphic Dark Theme), Modern ES6 JavaScript.
 
 ## Features
